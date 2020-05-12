@@ -1,4 +1,4 @@
-# Please-readme python API
+# Please-readme python API Part 1
 Please-readme is based on README classes which are like README templates. These classes have README creation functions. To import these classes and the basic functionality, see below:
 ```python
 from pleasereadme import generate_readme
