@@ -115,7 +115,7 @@ for more info visit [this link](example.com)
 
     **Syntax**
     `["code", "the line of code"]` will look like:
-    ` `the line of code` `
+    `` `the line of code` ``
 
 * `multi-line-code`:
 
