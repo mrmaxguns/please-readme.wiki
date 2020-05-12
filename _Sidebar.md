@@ -5,4 +5,4 @@
     * [Part 2](Python-API-2) - the `StandardReadme` class
     * [Part 3](Python-API-3) - creating your own readme classes
 * Command line interface
-    *[Command line basics](Command-Line-Interface-Basics)
+    * [Command line interface basics](Command-Line-Interface-Basics)
