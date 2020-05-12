@@ -1,0 +1,1 @@
+[Documentation](https://github.com/mrmaxguns/please-readme/wiki/) | [Homepage](https://github.com/mrmaxguns/please-readme/)
