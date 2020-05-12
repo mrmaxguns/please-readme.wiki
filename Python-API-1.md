@@ -4,6 +4,19 @@ Please-readme is based on README classes which are like README templates. These 
 from pleasereadme import generate_readme
 ```
 
+## Table of contents
+* [The CustomReadme class](#The-CustomReadme-class)
+    * [Title](#Title)
+    * [Description](#Description)
+    * [Sections](#Sections)
+    * [Things to know about sections](#Things-to-know-about-sections]
+    * [Markdown data types](#All-markdown-data-types)
+* [Methods of CustomReadme](#Methods-of-CustomReadme)
+    * [generate_template method](#generate_template)
+    * [create method](#create)
+
+
+
 ## The CustomReadme class
 The `CustomReadme` class is the most flexible and basic class that all other classes in this module inherit. It provides the least amount of restrictions for creating READMEs. Let's take a look at the syntax:
 ```python
@@ -27,7 +40,7 @@ The description will render under the title:
 2| The description goes here
 ```
 
-### The sections render under the description:
+### The sections render under the description
 ```
 1| # The title goes here
 2| The description goes here
