@@ -10,9 +10,9 @@ The `CustomReadme` class is the most flexible and basic class that all other cla
 CustomReadme(title=None, description=None, sections=None)
 ```
 **Arguments**
-* title (str): the title of the readme (the first line in the readme)
-* description (str): a description right under the title of the readme that describes the project.
-* sections (list): a list of tuples (see below for `section notation`)
+* `title` (str): the title of the readme (the first line in the readme)
+* `description` (str): a description right under the title of the readme that describes the project.
+* `sections` (list): a list of tuples (see below for `section data type`)
 
 ### Title
 The title argument will render like this:
@@ -47,4 +47,128 @@ The sections parameter takes in a special type of object as shown below:
     (
         "Another section",
         ...
+    )
 ]
+```
+
+Let us understand... Why do we use lists of tuples, not dictionaries. Well, because dictionaries are inherently not ordered which is a problem when we are writing a README. You wouldn't want installation steps mixed up! Now onto each part:
+* The outer list contains tuples, each tuple represents a section in the README.
+* The first index in the tuple is the name of the section. Section names render as `## NAME`.
+* The second index is another list of tuples. This is the content of the section. Each tuple is a section within the section (subsection). There can be as many subsections as you want.
+* The first index is a unique id number (the standard is counting up from zero for every subsection.). There can be the same id numbers in different sections. The id number is so that each element in the ordered dictionary is unique and you can't accidentally overwrite something.
+* The second index is a list. The first index in the list is the data type (aka. markdown data type) such as title (`###`), sub-title (`####`), code (` `` `), ul (unordered list: `*`), etc. (see: [all data types]()). The rest of the indices in the list depend on the data type you chose.
+* Remember, that this is markdown, so you can make your data include markdown links, etc.
+
+**Now for some practice**
+
+For example, the following section object...
+```python
+[
+    (
+        "Benefits of programming",
+        [
+            ("0", ["text", "Here are some benefits of programming:"]
+            ("1", ["ul", ["Self courage", "Enjoyment", "Improved intelligence"]])
+            ("2", ["blockquote", "Coding is a great hobby"])
+            ("3", ["text", "for more info visit [this link](example.com)"]
+        ]
+    )
+]
+```
+would render as this:
+```
+## Benefits of programming
+Here are some benefits of programming:
+* Self courage
+* Enjoyment
+* Improved intelligence
+> Coding is a great hobby
+for more info visit [this link](example.com)
+```
+
+### Things to know about sections
+* If an any one of the sections looks like this:
+    ```
+    ("section name", "")
+    ```
+   ... the section will not render in the markdown
+* All data can use markdown links, etc:
+    ```
+    ("section name", [("0", ["text", "Example: [link](example.com), **bold**, *italic*, etc"])])
+    ```
+   the section above will render as markdown.
+
+### All markdown data types
+* `title`:
+
+    **Syntax**
+    `["title", "thing you want in the title"]` will look like:
+    `### thing you want in the title`
+
+* `sub-title`:
+
+    **Syntax**
+    `["sub-title", "thing you want in the subtitle"]` will look like:
+    `### thing you want in the subtitle`
+
+* `code`:
+
+    **Syntax**
+    `["code", "the line of code"]` will look like:
+    ` `the line of code` `
+
+* `multi-line-code`:
+
+    **Syntax**
+    `["multi-line-code, ["first line", "second line"], "programming language"]` will look like:
+    ````
+    ```programming language
+    first line
+    second line
+    ```
+    ````
+
+* `text`:
+
+    **Syntax**
+    `["text", "the text"]` will look like:
+    `the text`
+
+* `blockquote`:
+
+    **Syntax**
+    `["blockquote", "quote"]` will look like:
+    `> quote`
+
+* `multi-line-blockquote`:
+
+    **Syntax**
+    `["multi-line-blockquote", ["line 1", "line 2"]]` will look like
+    ```
+    > line 1
+    > line 2
+    ```
+
+* `hr`
+
+    **syntax**
+    `["hr"]` will look like
+    `***`
+
+* `ul`
+
+    **syntax**
+    `["ul", ["element 1", "element 2"]]` will look like
+    ```
+    * element 1
+    * element 2
+    ```
+
+* `ol`
+
+    **syntax**
+    `["ol", ["number 1", "number 2"]]` will look like
+    ```
+    1. number 1
+    2. number 2
+    ```
