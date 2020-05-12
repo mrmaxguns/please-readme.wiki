@@ -49,4 +49,4 @@ Looks familiar if you read part 1. As you can see, this class just breaks the re
 * **All the methods of the StandardReadme class are exactly the same as methods of the `CustomReadme` class**.
 
 ***
-[<- previous](Python-API-1) - [next ->]()
+[<- previous](Python-API-1) - [next ->](Python-API-3)
