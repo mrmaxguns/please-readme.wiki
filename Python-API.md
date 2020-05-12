@@ -172,3 +172,63 @@ for more info visit [this link](example.com)
     1. number 1
     2. number 2
     ```
+
+## Methods of CustomReadme
+So you passed in the arguments during the creation of this class, as you see above, different inputs produce different outputs. But how do you get those outputs? The answer is CustomReadme methods.
+
+### generate_template
+The first method returns a string that contains valid markdown. Lines start with newlines.
+
+**Syntax**
+```python
+generate_template()
+```
+
+**Example**
+```python
+data = [
+    (
+        "Example",
+        [
+            ("0", ["text", "blah blah blah"]),
+            ("1", ["code", "some code"])
+        ]
+    )
+]
+
+my_template = generate_readme.CustomReadme("One Example", "Description", data)
+
+my_template.generate_template()
+```
+would return...
+```
+'# One Example\nDescription\n\n## Example\nblah blah blah\n```some code```'
+```
+
+### create
+The second method not only returns the template, it also creates a markdown file with all the template data in the specified filepath.
+
+**Syntax**
+```python
+create(path=None)
+```
+Arguments:
+* path: the absolute or relative path of the markdown file. If left as none, it will generate a file called `README.md` in the current working directory.
+
+**Example**
+Building from the previous example, say we are in the directory `/home/me/stuff`...
+```
+my_template.create()
+```
+would create a `README.md` in `/home/me/stuff`:
+README.md:
+````
+# One Example
+Description
+
+## Example
+blah blah blah
+```some code```
+````
+
+[Next page ->]()
