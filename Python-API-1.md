@@ -9,7 +9,7 @@ from pleasereadme import generate_readme
     * [Title](#Title)
     * [Description](#Description)
     * [Sections](#Sections)
-    * [Things to know about sections](#Things-to-know-about-sections]
+    * [Things to know about sections](#Things-to-know-about-sections)
     * [Markdown data types](#All-markdown-data-types)
 * [Methods of CustomReadme](#Methods-of-CustomReadme)
     * [generate_template method](#generate_template)
@@ -244,4 +244,5 @@ blah blah blah
 ```some code```
 ````
 
+***
 [Next page ->]()
