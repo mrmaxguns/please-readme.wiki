@@ -245,4 +245,4 @@ blah blah blah
 ````
 
 ***
-[Next page ->](Python-API-2)
+[<- previous](https://github.com/mrmaxguns/please-readme/wiki) - [next ->](Python-API-2)
