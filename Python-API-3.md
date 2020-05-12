@@ -11,13 +11,10 @@ from pleasereadme import generate_readme
 class MyCustomClass(generate_readme.CustomReadme):
     pass
 ```
-To create custom arguments, you might want to overwrite the default `__init__` function of the CustomReadme class and create your own arguments. Alternatively, the easier way is to inherit the `__init__` function by adding the `super` function for easier functionality.
+To create custom arguments, the easiest way is to inherit the custom readme class and keep the `__init__`, then format the arguments into a list and pass them as the sections. If you want to add more functionality such as new methods, you may want to create your own `__init__`. If you choose to do so, make sure to set `self.title` to the title, `self.description` to the description and set `self.sections` to the sections object.
 
+Most simple way to structure custom readme classes:
 ```python
-class MyCustomClassOvewriteDefaultInit(generate_readme.CustomReadme):
-    def __init__(self, my_own_argument):
-        pass # see below how to format code here
-
 class MyCustomClassKeepDefaultInit(generate_readme.CustomReadme):
     def __init__(self, title, description, section_1, section2):
         super().__init__(title, description, [section_1, section2])
