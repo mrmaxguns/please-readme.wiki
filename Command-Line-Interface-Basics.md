@@ -112,5 +112,53 @@ Write a phrase describing the software's role in your project. For example:
 The loop will continue, once you have added all software, and are ready to move on, just push enter.
 
 ***
+It will ask about how to contribute
+```
+How to contribute (read CONTRIBUTING.md) 
+```
+If left blank, a default message about reading CONTRIBUTING.md will be added.
 
+***
+Versioning:
+```
+Versioning (semver)
+```
+Versioning is sematic unless specified otherwise.
 
+***
+Now it will ask for an author. Here list any main contributors:
+```
+List any main authors that helped contribute
+The name of the author:
+```
+It will then ask for what they did:
+```
+A 3 letter phrase of what they did:
+```
+You can write for example
+> initial work
+
+It will then ask for the username of the author, which is the github/gitlab/bitbucket/etc username of the user:
+```
+The username of the author:
+```
+And finally a link to the github/etc homepage of the user:
+```
+A link to the user's profile/homepage
+```
+
+***
+Project license: will be MIT by default:
+```
+Project license (MIT): 
+```
+
+***
+One last loop/question. List any hat tips, inspiration, etc. Then push enter when done:
+```
+Acknowledgements - hat tips, inspiration, etc.
+* 
+```
+
+***
+You will finally see a confirmation page. Type `y` to create the readme and `n` to cancel. That is basically it!
