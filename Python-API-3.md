@@ -19,6 +19,5 @@ class MyCustomClassKeepDefaultInit(generate_readme.CustomReadme):
     def __init__(self, title, description, section_1, section2):
         super().__init__(title, description, [section_1, section2])
 ```
-
 ***
 [<- previous](Python-API-2) - [next ->]()
